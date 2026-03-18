@@ -1,0 +1,14 @@
+{
+  "name": "spectra-test-repo",
+  "version": "1.0.0",
+  "description": "Test repository for Spectra design-code drift detection. Contains 10 React components to match against a Figma design system.",
+  "private": true,
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^19.0.0"
+  }
+}
